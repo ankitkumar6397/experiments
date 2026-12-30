@@ -1,94 +1,49 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>E-commerce Product Page</title>
-
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f2f2f2;
-            margin: 0;
-            padding: 20px;
-        }
-
-        h1 {
-            text-align: center;
-            color: darkblue;
-            font-size: 32px;
-        }
-
-        .product {
-            width: 350px;
-            height: 480px;
-            background-color: white;
-            border: 2px solid black;
-            margin: 30px auto;
-            padding: 20px;
-            text-align: center;
-            border-radius: 10px;
-        }
-
-        .product img {
-            width: 250px;
-            height: 200px;
-            object-fit: contain;
-        }
-
-        .product h2 {
-            color: darkblue;
-            font-size: 24px;
-        }
-
-        .price {
-            color: green;
-            font-size: 22px;
-            font-weight: bold;
-        }
-
-        .description {
-            color: gray;
-            font-size: 16px;
-            margin: 15px;
-        }
-
-        button {
-            background-color: orange;
-            color: white;
-            border: none;
-            padding: 12px 25px;
-            font-size: 16px;
-            cursor: pointer;
-        }
-
-        button:hover {
-            background-color: darkorange;
-        }
-    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy - Product Page</title>
+    <link rel="stylesheet" href="experiment6.css">
 </head>
 
 <body>
 
-    <h1>E-commerce Product Page</h1>
+    <header class="site-header">
+        <h1>ShopEasy</h1>
+    </header>
 
-    <div class="product">
+    <main class="container">
 
-        <img src="https://placehold.co/500x400?text=Smartphone"
-        alt="Smartphone">
+        <section class="product-card">
 
-        <h2>Smartphone</h2>
+            <img
+                class="product-image"
+                src="tshirt.jpg"
+                alt="Classic Cotton T-Shirt"
+            >
 
-        <p class="price">Price: ₹15,999</p>
+            <h2 class="product-title">
+                Classic Cotton T-Shirt
+            </h2>
 
-        <p class="description">
-            This is a high-quality smartphone
-            with excellent features and performance.
-        </p>
+            <p class="product-desc">
+                Soft, breathable cotton. Regular fit.
+                Available in multiple colors.
+            </p>
 
-        <button>Add to Cart</button>
+            <div class="price-row">
+                <span class="price">₹799</span>
+                <span class="old-price">₹1,199</span>
+            </div>
 
-    </div>
+            <button class="add-cart" type="button">
+                Add to Cart
+            </button>
+
+        </section>
+
+    </main>      
 
 </body>
 </html>
-
